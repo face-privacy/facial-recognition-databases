@@ -61,8 +61,6 @@ Services that index public photos and allow anyone to search for a face.
 |---|---|---|
 | Clearview AI | https://clearview.ai | 30B+ image database; primarily sold to law enforcement. [Privacy portal](https://www.clearview.ai/privacy-and-requests) for deletion / opt-out. |
 | PimEyes (LE tier) | https://pimeyes.com | Also offered to investigators. |
-| DataWorks Plus | https://dataworksplus.com | Biometric, mugshot and facial recognition software for US police and public safety agencies. |
-| ROC (formerly Rank One Computing) | https://roc.ai/face-recognition/ | Face recognition software for government, military and identity verification. |
 
 ## Enterprise Facial Recognition Vendors
 
@@ -85,27 +83,6 @@ Companies that sell facial recognition technology to businesses, governments, ai
 | RealNetworks SAFR | https://safr.com | Face recognition for security, schools, retail. |
 | Yoti | https://www.yoti.com | Digital identity and age estimation using face. |
 | BioID | https://www.bioid.com | Face liveness detection and authentication. |
-| Amadeus | https://amadeus.com/en/airports/overview | Biometric systems for airports, airlines and border control. |
-| Ayonix | https://ayonix.com | Japanese face recognition and video analytics for airports, security and access control. |
-| BriefCam | https://www.milestonesys.com/products/briefcam | Video analytics with optional face recognition and watchlists; part of Milestone Systems. |
-| CyberLink FaceMe | https://www.cyberlink.com/faceme | Face recognition SDK and platform for security, retail and fintech. |
-| FaceFirst | https://www.facefirst.com | Face matching for retailers, casinos, airports and stadiums. |
-| FaceTec | https://www.facetec.com | 3D face verification and liveness SDK. |
-| Facewatch | https://www.facewatch.co.uk | Facial recognition watchlists used by UK retailers; subject access and other privacy requests go to its [data protection officer](https://www.facewatch.co.uk/privacy/). |
-| Hikvision | https://www.hikvision.com/en/ | Security cameras and face recognition access terminals. |
-| Incode | https://www.incode.com | Identity verification with face matching; publishes a [biometric data policy](https://www.incode.com/biometric-data-policy-and-notice/). |
-| Innovatrics | https://www.innovatrics.com/facial-recognition-technology/ | Facial recognition for governments, law enforcement and businesses. |
-| Jumio | https://www.jumio.com | Identity verification with face matching; [privacy center](https://www.jumio.com/privacy-center/) available. |
-| Neurotechnology VeriLook | https://www.neurotechnology.com/verilook.html | Face identification algorithm and SDK. |
-| NtechLab | https://ntechlab.com | Russian face, silhouette and vehicle recognition for government and business. |
-| Regula | https://regulaforensics.com/products/face-recognition-sdk/ | Face verification, matching and identification SDK. |
-| SITA Smart Path | https://www.sita.aero/smartpath | Face-based check-in, bag drop and boarding at airports. |
-| Suprema | https://www.supremainc.com/en/ | Access control devices with facial authentication. |
-| Veriff | https://www.veriff.com | Identity verification with face matching and age estimation; [privacy choices page](https://www.veriff.com/do-not-sell-my-personal-information). |
-| Verkada | https://www.verkada.com | Cloud-managed security cameras with face search. |
-| VisionLabs | https://visionlabs.ai | Face recognition for banks, government agencies and city surveillance projects. |
-| Wicket | https://www.wicketsoft.com | Facial authentication for stadium and event entry, access and payments. |
-| YITU Technology | https://www.yitutech.com/en | Chinese AI company offering facial recognition and video analysis. |
 
 ## Cloud Provider Face APIs
 
@@ -119,9 +96,6 @@ General-purpose facial recognition / analysis APIs offered by major cloud platfo
 | Face++ (Megvii) | https://www.faceplusplus.com | Public face detection / comparison API. |
 | Kairos | https://www.kairos.com | Developer-focused face recognition API. |
 | Luxand | https://www.luxand.cloud | Face recognition cloud API and SDK. |
-| Alibaba Cloud Face and Body | https://vision.aliyun.com/facebody | Face detection, comparison and search API (Chinese-language site). |
-| Baidu AI Face Recognition | https://ai.baidu.com/tech/face | Face recognition API for access control, attendance and payments (Chinese-language site). |
-| Tencent Cloud Face Recognition | https://www.tencentcloud.com/products/facerecognition | Face detection, comparison, search and verification API. |
 
 ## Other Notable Tools & Datasets
 
@@ -132,9 +106,6 @@ General-purpose facial recognition / analysis APIs offered by major cloud platfo
 | Yandex Images | https://yandex.com/images | Reverse image search; strong on faces. |
 | Bing Visual Search | https://www.bing.com/visualsearch | Reverse image search. |
 | Duplichecker | https://www.duplichecker.com/reverse-image-search.php | Reverse image search using Google, Bing and Yandex; [opt-out form](https://www.duplichecker.com/opt-out-request). |
-| CompreFace | https://github.com/exadel-inc/CompreFace | Free, open-source face recognition system for self-hosting. |
-| DeepFace | https://github.com/serengil/deepface | Open-source Python library for face recognition and facial attribute analysis. |
-| InsightFace | https://github.com/deepinsight/insightface | Open-source face analysis toolkit; also licenses commercial face recognition models. |
 
 ---
 
