@@ -105,7 +105,6 @@ General-purpose facial recognition / analysis APIs offered by major cloud platfo
 | Google Images / Lens | https://lens.google | Reverse image search. |
 | Yandex Images | https://yandex.com/images | Reverse image search; strong on faces. |
 | Bing Visual Search | https://www.bing.com/visualsearch | Reverse image search. |
-| Duplichecker | https://www.duplichecker.com/reverse-image-search.php | Reverse image search using Google, Bing and Yandex; [opt-out form](https://www.duplichecker.com/opt-out-request). |
 
 ---
 
@@ -129,10 +128,6 @@ You can also open an [Issue](../../issues) to suggest a change without editing t
 ## License
 
 This list is released under the [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/) license. You are free to share and adapt with attribution to FacePrivacy.ai.
-
-## Related
-
-[Shield blur](https://github.com/face-privacy/shield-blur): blur faces in your photos before you post them, in a way that can't be turned back into the original face. Free JavaScript and Python library, with the paper that describes the method.
 
 ## Maintained by
 
